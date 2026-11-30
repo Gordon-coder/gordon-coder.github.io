@@ -45,15 +45,41 @@ body {
     top: 0;
 }
 
-#tags {
+#socials {
     display: flex;
     flex-wrap: wrap;
     position: absolute;
-    justify-content: flex-end;
+    justify-content: right;
     list-style-type: none;
     right: 0;
     top: 40px;
     width: 50%;
+}
+
+#socials li {
+    margin: 2px 5px;
+    text-align: center;
+}
+
+#socials li a {
+    text-decoration: none;
+    color: black;
+}
+
+#socials li a:hover {
+    color: #0073e6;
+    font-weight: bold;
+}
+
+#tags {
+    display: flex;
+    flex-wrap: wrap;
+    position: static;
+    justify-content: center;
+    list-style-type: none;
+    width: 90%;
+    padding: 10px 10px;
+    margin: 10px auto;
 }
 
 #tags li {
@@ -79,11 +105,15 @@ body {
 
     #title {
         position: static;
+        justify-content: center;
+        text-align: center;
     }
 
-    #tags {
+    #socials {
         position: static;
-        width: 80%;
         justify-content: center;
+        width: 90%;
+        padding: 10px 10px;
+        margin: 10px auto;
     }
 }

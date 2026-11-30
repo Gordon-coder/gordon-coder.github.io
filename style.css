@@ -5,7 +5,7 @@ body {
     padding: 0;
 }
 
-#content {
+.container {
     max-width: min(800px, calc(100% - 80px));
     margin: 20px auto;
     padding: 20px;
@@ -88,6 +88,26 @@ body {
     padding: 6px 7px 4px;
     font-size: 12px;
     border-radius: 12px;
+}
+
+#projects {
+    padding: 20px;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    width: calc(100% - 40px);
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+    scrollbar-width: none;  /* Firefox, Safari 18.2+, Chromium 121+ */
+}
+
+.project-card {
+    min-width: 200px;
+    flex-basis: auto;
+    margin-right: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 @media (max-width: 880px) {

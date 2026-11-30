@@ -110,6 +110,10 @@ body {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
+.project-card:hover {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
 @media (max-width: 880px) {
     #profile_picture {
         position: static;

@@ -16,7 +16,7 @@ body {
 
 #title-bar {
     width: 100%;
-    min-height: 140px;
+    min-height: 130px;
     position: relative;
 }
 
@@ -74,12 +74,12 @@ body {
 #tags {
     display: flex;
     flex-wrap: wrap;
-    position: static;
-    justify-content: center;
+    position: absolute;
+    justify-content: right;
     list-style-type: none;
     width: 90%;
-    padding: 10px 10px;
-    margin: 10px auto;
+    top: 70px;
+    right: 0;
 }
 
 #tags li {
@@ -90,7 +90,7 @@ body {
     border-radius: 12px;
 }
 
-@media (max-width: 750px) {
+@media (max-width: 800px) {
     #profile_picture {
         position: static;
         display: block;
@@ -110,6 +110,14 @@ body {
     }
 
     #socials {
+        position: static;
+        justify-content: center;
+        width: 90%;
+        padding: 10px 10px;
+        margin: 10px auto;
+    }
+
+    #tags {
         position: static;
         justify-content: center;
         width: 90%;

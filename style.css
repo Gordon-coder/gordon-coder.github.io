@@ -6,8 +6,8 @@ body {
 }
 
 #content {
-    max-width: 800px;
-    margin: 40px auto;
+    max-width: min(800px, calc(100% - 80px));
+    margin: 20px auto;
     padding: 20px;
     background-color: #fff;
     border-radius: 10px;
@@ -90,7 +90,7 @@ body {
     border-radius: 12px;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 880px) {
     #profile_picture {
         position: static;
         display: block;
